@@ -1,0 +1,23 @@
+
+# .NET generated files
+bin/
+obj/
+.vs/
+
+# Node and Angular generated files
+node_modules/
+.angular/cache/
+dist/
+
+# IDE files
+.idea/
+.vscode/
+
+# User-specific files
+*.user
+*.suo
+
+# Environment and secrets
+.env
+.env.*
+!.env.example

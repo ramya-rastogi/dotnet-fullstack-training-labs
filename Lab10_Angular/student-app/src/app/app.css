@@ -1,0 +1,238 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:host {
+  display: block;
+  min-height: 100vh;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 55px 20px;
+  background: linear-gradient(135deg, #f3efff, #eaf5ff, #effcf6);
+  font-family: Arial, sans-serif;
+  color: #30304b;
+}
+
+.container {
+  max-width: 760px;
+  margin: auto;
+}
+
+header {
+  margin-bottom: 35px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: #e2dcff;
+  color: #5b5bd6;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+header h1 {
+  margin-top: 18px;
+  font-size: 42px;
+  letter-spacing: -1.5px;
+}
+
+header h1 span {
+  color: #6865d8;
+}
+
+header p {
+  margin-top: 10px;
+  color: #77778d;
+  font-size: 15px;
+}
+
+/* Add student card */
+
+.add-card,
+.list-card {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #ffffff;
+  border-radius: 20px;
+  padding: 28px;
+  margin-bottom: 22px;
+  box-shadow: 0 12px 35px rgba(80, 75, 140, 0.07);
+}
+
+.add-card h2,
+.list-card h2 {
+  font-size: 20px;
+}
+
+.add-card p,
+.list-heading p {
+  color: #88889d;
+  font-size: 13px;
+  margin-top: 7px;
+}
+
+.input-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.input-group input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px 16px;
+  border: 1px solid #deddf0;
+  border-radius: 11px;
+  outline: none;
+  font-size: 14px;
+}
+
+.input-group input:focus {
+  border-color: #7773df;
+  box-shadow: 0 0 0 3px #7773df20;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.add-btn {
+  padding: 14px 20px;
+  background: #5b5bd6;
+  color: white;
+  border-radius: 11px;
+}
+
+.add-btn:hover {
+  background: #4848bd;
+  transform: translateY(-2px);
+}
+
+/* Student list */
+
+.list-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.count {
+  background: #e7e5ff;
+  color: #5b5bd6;
+  padding: 8px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.student-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.student-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  background: #f8f8fc;
+  border: 1px solid #eeeeF7;
+  border-radius: 13px;
+  transition: 0.2s ease;
+}
+
+.student-item:hover {
+  transform: translateX(4px);
+  background: #f2f1ff;
+}
+
+.avatar {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 13px;
+  background: #dcd6ff;
+  color: #5652bc;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.student-info {
+  flex: 1;
+}
+
+.student-info h3 {
+  font-size: 15px;
+}
+
+.student-info p {
+  margin-top: 5px;
+  font-size: 12px;
+  color: #9292a5;
+}
+
+/* Delete button */
+
+.delete-btn {
+  background: #ffe0e0;
+  color: #c0392b;
+  padding: 9px 15px;
+  border-radius: 10px;
+}
+
+.delete-btn:hover {
+  background: #ffcaca;
+  transform: translateY(-2px);
+}
+
+.empty-message {
+  text-align: center;
+  padding: 25px 10px;
+  color: #9292a5;
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  color: #9999ad;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-top: 35px;
+}
+
+@media (max-width: 550px) {
+  .page {
+    padding: 35px 15px;
+  }
+
+  header h1 {
+    font-size: 32px;
+  }
+
+  .add-card,
+  .list-card {
+    padding: 20px;
+  }
+
+  .input-group {
+    flex-direction: column;
+  }
+
+  .add-btn {
+    width: 100%;
+  }
+}

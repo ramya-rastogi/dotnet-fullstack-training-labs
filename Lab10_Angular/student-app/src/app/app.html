@@ -1,0 +1,78 @@
+
+<div class="page">
+  <div class="container">
+
+    <header>
+      <span class="tag">STUDENT MANAGEMENT</span>
+      <h1>Student <span>Directory.</span></h1>
+      <p>Manage your student list in one simple place.</p>
+    </header>
+
+    <!-- Add Student Section -->
+    <section class="add-card">
+      <h2>Add a student</h2>
+      <p>Enter a student's name below.</p>
+
+      <div class="input-group">
+        <input
+          type="text"
+          placeholder="Enter student name..."
+          [(ngModel)]="newStudent"
+          (keyup.enter)="addStudent()"
+        >
+
+        <button class="add-btn" (click)="addStudent()">
+          + Add Student
+        </button>
+      </div>
+    </section>
+
+    <!-- Student List Section -->
+    <section class="list-card">
+
+      <div class="list-heading">
+        <div>
+          <h2>All Students</h2>
+          <p>Your current student directory</p>
+        </div>
+
+        <span class="count">
+          {{ students.length }} Students
+        </span>
+      </div>
+
+      <div class="student-list">
+
+        @for (student of students; track $index) {
+          <div class="student-item">
+
+            <div class="avatar">
+              {{ student.charAt(0).toUpperCase() }}
+            </div>
+
+            <div class="student-info">
+              <h3>{{ student }}</h3>
+              <p>Student #{{ $index + 1 }}</p>
+            </div>
+
+            <button
+              class="delete-btn"
+              (click)="deleteStudent($index)"
+            >
+              Delete
+            </button>
+
+          </div>
+        } @empty {
+          <p class="empty-message">
+            No students added yet. Add a student to get started!
+          </p>
+        }
+
+      </div>
+    </section>
+
+    <footer>BUILT WITH ANGULAR ✦</footer>
+
+  </div>
+</div>

@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countly - Click Counter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="page-container">
+
+        <nav class="navbar">
+            <div class="brand">
+                <span class="brand-icon">✳</span>
+                countly
+            </div>
+            <span class="nav-label">A LITTLE PRODUCTIVITY TOOL</span>
+        </nav>
+
+        <section class="counter-section">
+
+            <div class="intro">
+                <span class="tag">✦ YOUR DAILY COUNTER</span>
+                <h1>Small clicks.<br><span>Big progress.</span></h1>
+                <p>A simple space to count every little step.</p>
+            </div>
+
+            <div class="counter-card">
+
+                <div class="card-top">
+                    <span class="status-dot"></span>
+                    <span>LIVE COUNTER</span>
+                    <span class="card-decoration">✧</span>
+                </div>
+
+                <div class="counter-display">
+                    <span class="counter-label">YOUR COUNT</span>
+                    <h2 id="count">0</h2>
+                    <p id="message">Ready when you are!</p>
+                </div>
+
+                <div class="progress-container">
+                    <div class="progress-info">
+                        <span>Next milestone</span>
+                        <span id="progress-text">0 / 10</span>
+                    </div>
+
+                    <div class="progress-track">
+                        <div id="progress-fill"></div>
+                    </div>
+                </div>
+
+                <div class="button-group">
+                    <button id="addButton" class="add-button">
+                        <span>＋</span> Add count
+                    </button>
+
+                    <button id="resetButton" class="reset-button">
+                        ↻ Reset
+                    </button>
+                </div>
+
+                <p class="card-footer">ONE CLICK AT A TIME ✦</p>
+
+            </div>
+
+            <div class="bottom-note">
+                <span>✦</span> Keep going. You're making progress.
+            </div>
+
+        </section>
+
+        <footer>
+            MADE WITH CURIOSITY & A LITTLE BIT OF CODE
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
